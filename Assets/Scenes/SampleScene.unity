@@ -1219,6 +1219,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1136953034}
+  - component: {fileID: 1136953035}
   m_Layer: 0
   m_Name: GameController
   m_TagString: Untagged
@@ -1241,6 +1242,24 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1136953035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1136953032}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93b9a0266b9ab0d40969f8774a04da0b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  attempt_left: {fileID: 197971751}
+  hidden_word: {fileID: 1478225330}
+  usedLetters: {fileID: 909979145}
+  letter_input: {fileID: 529573924}
+  submitButton: {fileID: 1799192686}
+  attempts_left_text: 'Tentatives restantes :'
 --- !u!1 &1374156269
 GameObject:
   m_ObjectHideFlags: 0
@@ -1758,9 +1777,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: GameController, Assembly-CSharp
-        m_MethodName: CheckLetterFromInput
+      - m_Target: {fileID: 1136953035}
+        m_TargetAssemblyTypeName: GameControllerScript, Assembly-CSharp
+        m_MethodName: checkLetterInput
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
